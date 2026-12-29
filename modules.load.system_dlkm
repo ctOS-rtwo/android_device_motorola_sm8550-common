@@ -1,2 +1,3 @@
-zram.ko
 zsmalloc.ko
+zram.ko
+tipc.ko

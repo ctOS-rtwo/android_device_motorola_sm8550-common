@@ -68,10 +68,14 @@ BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_CMDLINE += \
+    android_arch_task_struct_size=512 \
     firmware_class.path=/vendor/firmware_mnt/image \
     nosoftlockup \
     printk.devkmsg=on \
-    sysctl.kernel.firmware_config.force_sysfs_fallback=1
+    sysctl.kernel.firmware_config.force_sysfs_fallback=1 \
+    fw_devlink=permissive \
+    fw_devlink.strict=0 \
+    bootlog_rawdump.enable=0
 BOARD_BOOTCONFIG += \
     androidboot.hardware=qcom \
     androidboot.memcg=1 \
@@ -102,6 +106,19 @@ BOOT_KERNEL_MODULES := $(strip $(shell cat $(COMMON_PATH)/modules.load.recovery 
 SYSTEM_KERNEL_MODULES := $(strip $(shell cat $(COMMON_PATH)/modules.load.system_dlkm))
 
 TARGET_KERNEL_EXT_MODULES := \
+    qcom/soc \
+    qcom/standalone/eusb2 \
+    qcom/standalone/panel_regulator \
+    qcom/standalone/tmecom \
+    qcom/standalone/ice \
+    qcom/standalone/soc_usb \
+    qcom/standalone/drm_dp \
+    qcom/standalone/geni \
+    qcom/standalone/ufs \
+    qcom/standalone/dwc3 \
+    qcom/soc/sound_usb_qcom \
+    qcom/soc/usb_gadget_function \
+    qcom/opensource/pmic-haptics \
     qcom/opensource/mmrm-driver \
     qcom/opensource/mm-drivers/hw_fence \
     qcom/opensource/mm-drivers/msm_ext_display \

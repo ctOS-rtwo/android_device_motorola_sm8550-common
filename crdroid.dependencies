@@ -1,12 +1,12 @@
 [
     {
-        "repository": "crdroidandroid/android_hardware_dolby",
+        "repository": "ctOS-rtwo/android_hardware_dolby",
         "target_path": "hardware/dolby",
-        "branch": "17.0-rtwo"
+        "branch": "6.18"
     },
     {
-        "repository": "crdroidandroid/android_packages_apps_LunarisDolby",
+        "repository": "ctOS-rtwo/android_packages_apps_LunarisDolby",
         "target_path": "packages/apps/LunarisDolby",
-        "branch": "17.0"
+        "branch": "6.18"
     }
 ]
