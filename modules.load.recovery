@@ -187,3 +187,5 @@ gpr_dlkm.ko
 spf_core_dlkm.ko
 adsp_loader_dlkm.ko
 qrng_dlkm.ko
+phy-qcom-qmp-usb.ko
+phy-qcom-qmp-usbc.ko
